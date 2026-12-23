@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SKY S1 제미나이 호출</string>
+    <string name="notification_channel_name">제미나이 음성 대기</string>
+    <string name="notification_channel_desc">스카이 핏 S1 스마트안경 음성 키워드 및 터치 버튼 호출을 대기합니다.</string>
+</resources>

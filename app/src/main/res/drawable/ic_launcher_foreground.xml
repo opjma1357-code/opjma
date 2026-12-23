@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Smart glasses outline -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,52c0,-6 5,-10 11,-10h8c5,0 9,4 9,9v1c0,6 -5,10 -11,10h-6c-6,0 -11,-4 -11,-10zM56,51c0,-5 4,-9 9,-9h8c6,0 11,4 11,10s-5,10 -11,10h-6c-6,0 -11,-4 -11,-10zM52,50h4"
+        android:strokeWidth="4"
+        android:strokeColor="#38BDF8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Sparkle (Gemini motif) -->
+    <path
+        android:fillColor="#A78BFA"
+        android:pathData="M54,28l2.5,6.5L63,37l-6.5,2.5L54,46l-2.5,-6.5L45,37l6.5,-2.5z" />
+</vector>
